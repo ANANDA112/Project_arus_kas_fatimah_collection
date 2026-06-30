@@ -1,0 +1,1 @@
+<?php $paths = [ 'app\Models\CashFlowTransaction.php', 'app\Livewire\Cashflow\Dashboard.php', 'app\Livewire\Cashflow\Income.php', 'app\Livewire\Cashflow\Expense.php', 'app\Livewire\Cashflow\Reports.php' ]; foreach ($paths as $p) { echo file_get_contents($p); }

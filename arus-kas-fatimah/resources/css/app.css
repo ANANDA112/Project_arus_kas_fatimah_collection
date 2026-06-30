@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --fc-cream: #FAF9F6;
+    --fc-pink: #FDD5D5;
+    --fc-brown: #6D4E3A;
+    --fc-brown-light: #8B6F55;
+    --fc-brown-faded: rgba(109, 78, 58, 0.08);
+    --fc-brown-border: rgba(109, 78, 58, 0.15);
+    --fc-white: #FFFFFF;
+}
